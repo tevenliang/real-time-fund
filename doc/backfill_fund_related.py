@@ -3,14 +3,14 @@
 只灌"名称型"板块（非 BK 开头 ID）；BK 开头的是板块 ID，无法映射为名称，交由前端显示。
 用法: python3 backfill_fund_related.py <SERVICE_ROLE_KEY> <JSON路径>
 """
-import sys, json, re, requests
+import os, sys, json, re, requests
 
-SUPABASE_URL = "https://lkmdydlrnpukpxkyagit.supabase.co"
+SUPABASE_URL = os.environ.get("SUPABASE_URL", "").rstrip("/")
 
 key = sys.argv[1] if len(sys.argv) > 1 else ""
 json_path = sys.argv[2] if len(sys.argv) > 2 else "/Users/tianwenliang/Documents/agent_spaces/fund/持仓导出_基估宝.json"
-if not key:
-    print("请提供 service_role key")
+if not key or not SUPABASE_URL:
+    print("请设置 SUPABASE_URL 并提供 service_role key")
     sys.exit(1)
 
 with open(json_path, encoding="utf-8") as f:

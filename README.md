@@ -2,10 +2,13 @@
 
 一个基于 Next.js 开发的基金估值与重仓股实时追踪工具。采用玻璃拟态设计（Glassmorphism），支持移动端适配。
 
+- **维护者**：Steven Liang（GitHub: [tevenliang](https://github.com/tevenliang)）
+- **联系邮箱**：[teven.liang@gmail.com](mailto:teven.liang@gmail.com)
+
 - **项目介绍官网**：[https://fund.cc.cd/home/](https://fund.cc.cd/home/)
 - **应用预览地址**：
   1. [https://fund.cc.cd/](https://fund.cc.cd/) （推荐，加速国内访问）
-  2. [https://hzm0321.github.io/real-time-fund/](https://hzm0321.github.io/real-time-fund/)
+  2. [https://tevenliang.github.io/real-time-fund/](https://tevenliang.github.io/real-time-fund/)
 
 ## 📸 界面预览
 
@@ -25,11 +28,11 @@
 
 ## Star History
 
-<a href="https://www.star-history.com/?repos=hzm0321%2Freal-time-fund&type=date&legend=top-left">
+<a href="https://www.star-history.com/?repos=tevenliang%2Freal-time-fund&type=date&legend=top-left">
  <picture>
-   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=hzm0321/real-time-fund&type=date&theme=dark&legend=top-left&sealed_token=uqcuaLvgb3Aq07R3KcrXIc_PUJ4IWyDLbNFrAREdVyaDQbln1bhfGGTJKYc8MAZBTS-c1BsyGO8Vyl9FduEa32KDI_dmFw8j4UaArC7ROA4g5MMR087plPKENee8zZQDDQ_YFnFGbairNxciy_MdnPK3mxtO5OIQ6TTzBmTawwiMDx7Kyt_cgCc6xvUH" />
-   <source media="(prefers-color-scheme: light)" srcset="https://api.star-history.com/chart?repos=hzm0321/real-time-fund&type=date&legend=top-left&sealed_token=uqcuaLvgb3Aq07R3KcrXIc_PUJ4IWyDLbNFrAREdVyaDQbln1bhfGGTJKYc8MAZBTS-c1BsyGO8Vyl9FduEa32KDI_dmFw8j4UaArC7ROA4g5MMR087plPKENee8zZQDDQ_YFnFGbairNxciy_MdnPK3mxtO5OIQ6TTzBmTawwiMDx7Kyt_cgCc6xvUH" />
-   <img alt="Star History Chart" src="https://api.star-history.com/chart?repos=hzm0321/real-time-fund&type=date&legend=top-left&sealed_token=uqcuaLvgb3Aq07R3KcrXIc_PUJ4IWyDLbNFrAREdVyaDQbln1bhfGGTJKYc8MAZBTS-c1BsyGO8Vyl9FduEa32KDI_dmFw8j4UaArC7ROA4g5MMR087plPKENee8zZQDDQ_YFnFGbairNxciy_MdnPK3mxtO5OIQ6TTzBmTawwiMDx7Kyt_cgCc6xvUH" />
+   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=tevenliang/real-time-fund&type=date&theme=dark&legend=top-left&sealed_token=uqcuaLvgb3Aq07R3KcrXIc_PUJ4IWyDLbNFrAREdVyaDQbln1bhfGGTJKYc8MAZBTS-c1BsyGO8Vyl9FduEa32KDI_dmFw8j4UaArC7ROA4g5MMR087plPKENee8zZQDDQ_YFnFGbairNxciy_MdnPK3mxtO5OIQ6TTzBmTawwiMDx7Kyt_cgCc6xvUH" />
+   <source media="(prefers-color-scheme: light)" srcset="https://api.star-history.com/chart?repos=tevenliang/real-time-fund&type=date&legend=top-left&sealed_token=uqcuaLvgb3Aq07R3KcrXIc_PUJ4IWyDLbNFrAREdVyaDQbln1bhfGGTJKYc8MAZBTS-c1BsyGO8Vyl9FduEa32KDI_dmFw8j4UaArC7ROA4g5MMR087plPKENee8zZQDDQ_YFnFGbairNxciy_MdnPK3mxtO5OIQ6TTzBmTawwiMDx7Kyt_cgCc6xvUH" />
+   <img alt="Star History Chart" src="https://api.star-history.com/chart?repos=tevenliang/real-time-fund&type=date&legend=top-left&sealed_token=uqcuaLvgb3Aq07R3KcrXIc_PUJ4IWyDLbNFrAREdVyaDQbln1bhfGGTJKYc8MAZBTS-c1BsyGO8Vyl9FduEa32KDI_dmFw8j4UaArC7ROA4g5MMR087plPKENee8zZQDDQ_YFnFGbairNxciy_MdnPK3mxtO5OIQ6TTzBmTawwiMDx7Kyt_cgCc6xvUH" />
  </picture>
 </a>
 
@@ -93,7 +96,7 @@ npm install -g @jigubao/cli
 1. 克隆仓库：
 
    ```bash
-   git clone https://github.com/hzm0321/real-time-fund.git
+   git clone https://github.com/tevenliang/real-time-fund.git
    cd real-time-fund
    ```
 
@@ -113,7 +116,7 @@ npm install -g @jigubao/cli
 - `NEXT_PUBLIC_Supabase_ANON_KEY`：Supabase 匿名公钥
 - `NEXT_PUBLIC_WEB3FORMS_ACCESS_KEY`：Web3Forms Access Key
 - `NEXT_PUBLIC_GA_ID`：Google Analytics Measurement ID（如 `G-xxxx`）
-- `NEXT_PUBLIC_GITHUB_LATEST_RELEASE_URL`：GitHub 最新 Release 接口地址，用于在页面中展示"发现新版本"提示（如：`https://api.github.com/repos/hzm0321/real-time-fund/releases/latest`）
+- `NEXT_PUBLIC_GITHUB_LATEST_RELEASE_URL`：GitHub 最新 Release 接口地址，用于在页面中展示"发现新版本"提示（如：`https://api.github.com/repos/tevenliang/real-time-fund/releases/latest`）
 - `NEXT_PUBLIC_IS_GITHUB_LOGIN`：控制是否开启 GitHub OAuth 登录功能，可选值 `true` / `false`（默认 `false`）
 
 注：如不使用登录、反馈或 GA 统计功能，可不设置对应变量
@@ -164,7 +167,7 @@ npm install -g @jigubao/cli
    - 访问 GitHub → Settings → Developer settings → OAuth Apps → New OAuth App
    - 填写信息：
      - Application name：自定义应用名称
-     - Homepage URL：你的应用地址（如 `https://hzm0321.github.io/real-time-fund/`）
+     - Homepage URL：你的应用地址（如 `https://tevenliang.github.io/real-time-fund/`）
      - Authorization callback URL：`https://<your-supabase-project-id>.supabase.co/auth/v1/callback`
    - 创建后获取 **Client ID** 和 **Client Secret**
 
@@ -176,8 +179,8 @@ npm install -g @jigubao/cli
 
    **第三步：配置站点 URL（重要）**
    - Supabase控制台 → Authentication → URL Configuration
-   - **Site URL**：设置为你的应用主域名（如 `https://hzm0321.github.io/`）
-   - **Redirect URLs**：添加你的应用完整路径（如 `https://hzm0321.github.io/real-time-fund/`）
+   - **Site URL**：设置为你的应用主域名（如 `https://tevenliang.github.io/`）
+   - **Redirect URLs**：添加你的应用完整路径（如 `https://tevenliang.github.io/real-time-fund/`）
 
    配置完成后，用户即可通过 GitHub 账号一键登录。
 
@@ -301,20 +304,20 @@ docker compose up -d
 1. **拉取镜像**
 
    ```bash
-   docker pull hzm0321/real-time-fund:latest
+   docker pull tevenliang/real-time-fund:latest
    ```
 
 2. **启动容器**  
    访问 [http://localhost:3000](http://localhost:3000) 即可使用。
 
    ```bash
-   docker run -d -p 3000:3000 --name real-time-fund --restart always hzm0321/real-time-fund:latest
+   docker run -d -p 3000:3000 --name real-time-fund --restart always tevenliang/real-time-fund:latest
    ```
 
 3. **使用自定义环境变量（运行时替换）**  
    镜像内已预置占位符，启动时通过环境变量即可覆盖，无需重新构建。例如使用本地 `.env`：
    ```bash
-   docker run -d -p 3000:3000 --name real-time-fund --restart always --env-file .env hzm0321/real-time-fund:latest
+   docker run -d -p 3000:3000 --name real-time-fund --restart always --env-file .env tevenliang/real-time-fund:latest
    ```
    或单独指定变量：`-e NEXT_PUBLIC_SUPABASE_URL=xxx -e NEXT_PUBLIC_SUPABASE_ANON_KEY=xxx`。  
    变量名与本地开发一致：`NEXT_PUBLIC_SUPABASE_URL`、`NEXT_PUBLIC_SUPABASE_ANON_KEY`、`NEXT_PUBLIC_WEB3FORMS_ACCESS_KEY`、`NEXT_PUBLIC_GA_ID`、`NEXT_PUBLIC_GITHUB_LATEST_RELEASE_URL`。
@@ -349,4 +352,4 @@ docker compose up -d
 ---
 
 二开或转载需注明出处。  
-Made by [hzm](https://github.com/hzm0321)
+Made by [Steven Liang](https://github.com/tevenliang) — contact: [teven.liang@gmail.com](mailto:teven.liang@gmail.com)

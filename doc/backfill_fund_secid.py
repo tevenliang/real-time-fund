@@ -3,14 +3,14 @@
 用法: python3 backfill_fund_secid.py <SERVICE_ROLE_KEY>
 依赖: pip install requests
 """
-import sys, csv, requests
+import os, sys, csv, requests
 
-SUPABASE_URL = "https://lkmdydlrnpukpxkyagit.supabase.co"
+SUPABASE_URL = os.environ.get("SUPABASE_URL", "").rstrip("/")
 CSV_PATH = "/home/ubuntu/apps/real-time-fund/doc/related_sector_secid.csv"
 
 key = sys.argv[1] if len(sys.argv) > 1 else ""
-if not key:
-    print("请提供 service_role key")
+if not key or not SUPABASE_URL:
+    print("请设置 SUPABASE_URL 并提供 service_role key")
     sys.exit(1)
 
 headers = {

@@ -7,7 +7,7 @@
 set -e
 
 APP_DIR=/home/ubuntu/apps/real-time-fund
-REPO="hzm0321/real-time-fund"
+REPO="tevenliang/real-time-fund"
 cd "$APP_DIR"
 
 echo "==> [1/6] 查 GitHub 最新 release..."
